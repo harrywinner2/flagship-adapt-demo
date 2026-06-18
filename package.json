@@ -1,0 +1,7 @@
+{
+  "name": "tiny-greeter",
+  "version": "1.0.0",
+  "description": "A tiny Node HTTP greeter app",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}
